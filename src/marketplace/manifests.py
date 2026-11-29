@@ -45,12 +45,7 @@ def generate(
 
 def pinned(root: Path, catalog: Catalog) -> dict[str, str]:
     """The recorded pins, requiring one for every listed repository."""
-    current = recorded(root)
-    if missing := [name for name in catalog.repositories if name not in current]:
-        raise marketplace.pins.PinError(
-            f"No pin for {', '.join(missing)}. Run: uv run marketplace generate"
-        )
-    return current
+    return marketplace.pins.require(recorded(root), catalog.repositories)
 
 
 def stale(root: Path, catalog: Catalog) -> list[PurePosixPath]:

@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from marketplace.pins import PinError, head, recorded
+from marketplace.pins import PinError, head, recorded, require
 
 RUST = "https://github.com/tjentic/rust-standards.git"
 
@@ -65,3 +65,14 @@ def test_head_reads_the_default_branch_commit(
 def test_head_reports_an_unreachable_repository(tmp_path: Path) -> None:
     with pytest.raises(PinError, match="Cannot read the head"):
         head((tmp_path / "missing").as_uri())
+
+
+def test_require_keeps_only_the_listed_repositories() -> None:
+    pins = {"rust-standards": "a" * 40, "old-standards": "b" * 40}
+
+    assert require(pins, ["rust-standards"]) == {"rust-standards": "a" * 40}
+
+
+def test_require_names_each_repository_without_a_pin() -> None:
+    with pytest.raises(PinError, match="No pin for dev-standards, python-standards"):
+        require({}, ["dev-standards", "python-standards"])

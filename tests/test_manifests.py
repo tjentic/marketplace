@@ -42,7 +42,9 @@ def renovate(path: Path, url: str, digest: str) -> None:
         return found[0][: start - offset] + digest + found[0][end - offset :]
 
     path.write_text(
-        RENOVATE.sub(move, path.read_text(encoding="utf-8")), encoding="utf-8"
+        RENOVATE.sub(move, path.read_text(encoding="utf-8")),
+        encoding="utf-8",
+        newline="\n",
     )
 
 
@@ -134,6 +136,7 @@ def test_check_fails_when_a_manifest_is_edited_by_hand(
     path.write_text(
         path.read_text(encoding="utf-8").replace('"rust"', '"rusty"', 1),
         encoding="utf-8",
+        newline="\n",
     )
 
     assert stale(generated, catalog) == [MANIFESTS[0].PATH]

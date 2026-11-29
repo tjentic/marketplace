@@ -2,7 +2,7 @@
 
 import re
 import subprocess
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from pathlib import Path
 from typing import Annotated
 
@@ -51,6 +51,16 @@ def recorded(paths: Iterable[Path]) -> dict[str, str]:
                     f"{pins[repository]} and {entry.source.sha}"
                 )
     return pins
+
+
+def require(pins: Mapping[str, str], repositories: Iterable[str]) -> dict[str, str]:
+    """The pins of the given repositories, failing when one has none."""
+    wanted = list(repositories)
+    if missing := [name for name in wanted if name not in pins]:
+        raise PinError(
+            f"No pin for {', '.join(missing)}. Run: uv run marketplace generate"
+        )
+    return {name: pins[name] for name in wanted}
 
 
 def head(url: str) -> str:
