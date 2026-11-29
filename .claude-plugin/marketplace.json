@@ -1,0 +1,109 @@
+{
+  "name": "tjentic",
+  "description": "Every plugin the tjentic organization publishes: agent, development, documentation, learning, personal, Python and Rust conventions, and the plugin template.",
+  "owner": {
+    "name": "TJentic"
+  },
+  "plugins": [
+    {
+      "name": "agent",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/agent-standards.git",
+        "sha": "240f87dbd37c51783f393ce815bbf7af97edc2c3"
+      }
+    },
+    {
+      "name": "dev",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/dev-standards.git",
+        "sha": "c6eff6369ceb3479b7576064bf51475aa1df29cd"
+      }
+    },
+    {
+      "name": "documentation",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/documentation-standards.git",
+        "sha": "c37ece0d41fdd6bdec01ef32309ffea518a4c8de"
+      }
+    },
+    {
+      "name": "learning",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/learning-standards.git",
+        "sha": "ef83cf5cc86b8a5a025933828e95003faffd6893"
+      }
+    },
+    {
+      "name": "personal",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/personal-standards.git",
+        "sha": "450fcf4ac2acfe4431d10744f32ee3dd291d96de"
+      }
+    },
+    {
+      "name": "python",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/python-standards.git",
+        "sha": "864dc634b26faab2ca7dc27aae7586c24c81b7f1"
+      }
+    },
+    {
+      "name": "rust",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/rust-standards.git",
+        "sha": "00f3f869050ab2ef7b9d2cc387086f7db38578c5"
+      }
+    },
+    {
+      "name": "diesel",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/rust-standards.git",
+        "path": "plugins/diesel",
+        "sha": "00f3f869050ab2ef7b9d2cc387086f7db38578c5"
+      },
+      "dependencies": [
+        "rust"
+      ]
+    },
+    {
+      "name": "seaorm",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/rust-standards.git",
+        "path": "plugins/seaorm",
+        "sha": "00f3f869050ab2ef7b9d2cc387086f7db38578c5"
+      },
+      "dependencies": [
+        "rust"
+      ]
+    },
+    {
+      "name": "sqlx",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/rust-standards.git",
+        "path": "plugins/sqlx",
+        "sha": "00f3f869050ab2ef7b9d2cc387086f7db38578c5"
+      },
+      "dependencies": [
+        "rust"
+      ]
+    },
+    {
+      "name": "template",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tjentic/plugin-template.git",
+        "sha": "a150d4fd2d651a0ea3c4a419941789f48433de28"
+      }
+    }
+  ]
+}

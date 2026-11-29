@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+      - run: uv sync --locked
+      - run: uv run --locked ruff format --check
+      - run: uv run --locked ruff check
+      - run: uv run --locked mypy
+      - run: uv run --locked pytest
+      - name: The manifests match plugins.toml
+        run: uv run --locked marketplace check
+      - name: Each pinned commit publishes the listed plugins
+        run: uv run --locked marketplace verify
+      - name: Python standards
+        if: runner.os == 'Linux'
+        run: uv tool run --isolated --from git+https://github.com/tjentic/python-standards.git@864dc634b26faab2ca7dc27aae7586c24c81b7f1 check-python-standards --root .
+      - name: Links and instruction files
+        if: runner.os == 'Linux'
+        run: uv tool run --isolated --from "git+https://github.com/tjentic/documentation-standards.git@c37ece0d41fdd6bdec01ef32309ffea518a4c8de#subdirectory=packages/check-docs" check-docs --root .
