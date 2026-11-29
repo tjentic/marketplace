@@ -1,0 +1,58 @@
+# Every plugin the tjentic organization publishes.
+#
+# `marketplace generate` writes the Claude Code and Codex manifests from this list.
+# The commit each repository is pinned to lives only in those manifests, where Renovate
+# moves it. `marketplace check` fails when this list and either manifest disagree.
+#
+# A plugin's `match` lists case-sensitive path patterns (`PurePosixPath.match`) that
+# select it for a repository with a matching file. A plugin without `match` is never
+# detected from files: a project selects it explicitly.
+
+name = "tjentic"
+display-name = "TJentic"
+owner = "TJentic"
+description = "Every plugin the tjentic organization publishes: agent, development, documentation, learning, personal, Python and Rust conventions, and the plugin template."
+
+[plugins.agent]
+repository = "agent-standards"
+
+[plugins.dev]
+repository = "dev-standards"
+
+# Every repository has Markdown, so documentation is never detected. Select it explicitly.
+[plugins.documentation]
+repository = "documentation-standards"
+
+# Learning has no file to detect. Select it explicitly in a project that teaches.
+[plugins.learning]
+repository = "learning-standards"
+
+[plugins.personal]
+repository = "personal-standards"
+
+[plugins.python]
+repository = "python-standards"
+match = ["pyproject.toml", "*.py", "*.pyi"]
+
+[plugins.rust]
+repository = "rust-standards"
+match = ["Cargo.toml", "*.rs"]
+
+# File names cannot identify these frameworks. Select them explicitly.
+[plugins.diesel]
+repository = "rust-standards"
+path = "plugins/diesel"
+dependencies = ["rust"]
+
+[plugins.seaorm]
+repository = "rust-standards"
+path = "plugins/seaorm"
+dependencies = ["rust"]
+
+[plugins.sqlx]
+repository = "rust-standards"
+path = "plugins/sqlx"
+dependencies = ["rust"]
+
+[plugins.template]
+repository = "plugin-template"

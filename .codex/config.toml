@@ -1,0 +1,13 @@
+[marketplaces.tjentic-python]
+source_type = "git"
+source = "https://github.com/tjentic/python-standards.git"
+
+[marketplaces.tjentic-documentation]
+source_type = "git"
+source = "https://github.com/tjentic/documentation-standards.git"
+
+[plugins."python@tjentic-python"]
+enabled = true
+
+[plugins."documentation@tjentic-documentation"]
+enabled = true
