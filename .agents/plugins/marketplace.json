@@ -108,7 +108,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/learning-standards.git",
         "path": "plugins/learning",
-        "sha": "f348edccefed0f459424654c5ac8c0aacb7aadb8"
+        "sha": "3c627a92ca33334d367a204d245024400c139d1a"
       },
       "policy": {
         "installation": "AVAILABLE",
