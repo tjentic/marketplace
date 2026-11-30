@@ -1,6 +1,6 @@
 {
   "name": "tjentic",
-  "description": "Every plugin the tjentic organization publishes: agent, development, documentation, learning, personal, Python and Rust conventions, and the plugin template.",
+  "description": "Every plugin the tjentic organization publishes: agent, C++, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template.",
   "owner": {
     "name": "TJentic"
   },
@@ -15,12 +15,48 @@
       }
     },
     {
+      "name": "cpp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/cpp-standards.git",
+        "path": "plugins/cpp",
+        "sha": "797e2b409d991a11c5b3c1375994bc8ac93a7f24"
+      }
+    },
+    {
       "name": "dev",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
         "sha": "71b5fd328f4496081282b6b69b833d50efa35e0c"
+      }
+    },
+    {
+      "name": "dotnet",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/dotnet-standards.git",
+        "path": "plugins/dotnet",
+        "sha": "b94880c365c751a10bc0b1b4c92ffe6b1871a547"
+      }
+    },
+    {
+      "name": "github",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/github-standards.git",
+        "path": "plugins/github",
+        "sha": "a29436fd52a0daf12551a2444c6893c5eca42b2e"
+      }
+    },
+    {
+      "name": "github-actions",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/github-standards.git",
+        "path": "plugins/github-actions",
+        "sha": "a29436fd52a0daf12551a2444c6893c5eca42b2e"
       }
     },
     {
@@ -48,6 +84,15 @@
         "url": "https://github.com/tjentic/personal-standards.git",
         "path": "plugins/personal",
         "sha": "c0dfabc8ae7b82a32236f0b9c280dc1056d0f8af"
+      }
+    },
+    {
+      "name": "work",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/work-standards.git",
+        "path": "plugins/work",
+        "sha": "3ab05870c47f9375d48827dc6b98f0156bad0bea"
       }
     },
     {
@@ -102,6 +147,42 @@
       },
       "dependencies": [
         "rust"
+      ]
+    },
+    {
+      "name": "efcore",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/dotnet-standards.git",
+        "path": "plugins/efcore",
+        "sha": "b94880c365c751a10bc0b1b4c92ffe6b1871a547"
+      },
+      "dependencies": [
+        "dotnet"
+      ]
+    },
+    {
+      "name": "aspnetcore",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/dotnet-standards.git",
+        "path": "plugins/aspnetcore",
+        "sha": "b94880c365c751a10bc0b1b4c92ffe6b1871a547"
+      },
+      "dependencies": [
+        "dotnet"
+      ]
+    },
+    {
+      "name": "aspire",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/dotnet-standards.git",
+        "path": "plugins/aspire",
+        "sha": "b94880c365c751a10bc0b1b4c92ffe6b1871a547"
+      },
+      "dependencies": [
+        "dotnet"
       ]
     },
     {
