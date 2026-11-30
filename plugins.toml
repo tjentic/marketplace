@@ -11,15 +11,36 @@
 name = "tjentic"
 display-name = "TJentic"
 owner = "TJentic"
-description = "Every plugin the tjentic organization publishes: agent, development, documentation, learning, personal, Python and Rust conventions, and the plugin template."
+description = "Every plugin the tjentic organization publishes: agent, C++, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
 
 [plugins.agent]
 repository = "agent-standards"
 path = "plugins/agent"
 
+[plugins.cpp]
+repository = "cpp-standards"
+path = "plugins/cpp"
+match = ["CMakeLists.txt", "*.cpp", "*.cc", "*.cxx", "*.hpp", "*.hh", "*.hxx"]
+
 [plugins.dev]
 repository = "dev-standards"
 path = "plugins/dev"
+
+[plugins.dotnet]
+repository = "dotnet-standards"
+path = "plugins/dotnet"
+match = ["*.csproj", "*.cs", "*.sln", "*.slnx"]
+
+# GitHub hosts any repository, so no file names identify it. Select it explicitly.
+[plugins.github]
+repository = "github-standards"
+path = "plugins/github"
+
+# A workflow file selects it.
+[plugins.github-actions]
+repository = "github-standards"
+path = "plugins/github-actions"
+match = [".github/workflows/*.yml", ".github/workflows/*.yaml"]
 
 # Every repository has Markdown, so documentation is never detected. Select it explicitly.
 [plugins.documentation]
@@ -34,6 +55,11 @@ path = "plugins/learning"
 [plugins.personal]
 repository = "personal-standards"
 path = "plugins/personal"
+
+# Work conventions belong to an employer, not to a file. Select them explicitly.
+[plugins.work]
+repository = "work-standards"
+path = "plugins/work"
 
 [plugins.python]
 repository = "python-standards"
@@ -60,6 +86,22 @@ dependencies = ["rust"]
 repository = "rust-standards"
 path = "plugins/sqlx"
 dependencies = ["rust"]
+
+# File names cannot identify these .NET frameworks either. Select them explicitly.
+[plugins.efcore]
+repository = "dotnet-standards"
+path = "plugins/efcore"
+dependencies = ["dotnet"]
+
+[plugins.aspnetcore]
+repository = "dotnet-standards"
+path = "plugins/aspnetcore"
+dependencies = ["dotnet"]
+
+[plugins.aspire]
+repository = "dotnet-standards"
+path = "plugins/aspire"
+dependencies = ["dotnet"]
 
 [plugins.template]
 repository = "plugin-template"
