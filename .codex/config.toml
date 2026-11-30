@@ -7,3 +7,6 @@ enabled = true
 
 [plugins."python@tjentic"]
 enabled = true
+
+[plugins."github-actions@tjentic"]
+enabled = true
