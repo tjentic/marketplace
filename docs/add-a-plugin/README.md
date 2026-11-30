@@ -7,11 +7,12 @@ never edit them by hand.
 ```toml
 [plugins.rust]
 repository = "rust-standards"   # under github.com/tjentic
+path = "plugins/rust"           # the plugin's folder; leave out for the repository root
 match = ["Cargo.toml", "*.rs"]  # files that select it for a project
 
 [plugins.diesel]
 repository = "rust-standards"
-path = "plugins/diesel"         # the plugin's folder; leave out for the repository root
+path = "plugins/diesel"
 dependencies = ["rust"]         # plugins Claude Code installs with it
 ```
 
