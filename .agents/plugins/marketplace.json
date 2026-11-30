@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
-        "sha": "71b5fd328f4496081282b6b69b833d50efa35e0c"
+        "sha": "9c76f8fca5906e692d100b2f1fe8db033244ddb3"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/personal-standards.git",
         "path": "plugins/personal",
-        "sha": "c0dfabc8ae7b82a32236f0b9c280dc1056d0f8af"
+        "sha": "cf953b3761d0a2e3b06eb033e1d5b574ddcfb7ef"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/python-standards.git",
         "path": "plugins/python",
-        "sha": "ac106d4239585d0966391e3a5e5fbad8f43d1f34"
+        "sha": "583c211b24356017b4750e9fc858f5113a5d4951"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/rust",
-        "sha": "84372b2bc6027899081d702a0d03ac75e1565e5f"
+        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/diesel",
-        "sha": "84372b2bc6027899081d702a0d03ac75e1565e5f"
+        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -192,7 +192,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/seaorm",
-        "sha": "84372b2bc6027899081d702a0d03ac75e1565e5f"
+        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -206,7 +206,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/sqlx",
-        "sha": "84372b2bc6027899081d702a0d03ac75e1565e5f"
+        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
       },
       "policy": {
         "installation": "AVAILABLE",
