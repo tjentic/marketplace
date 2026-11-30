@@ -15,27 +15,34 @@ description = "Every plugin the tjentic organization publishes: agent, developme
 
 [plugins.agent]
 repository = "agent-standards"
+path = "plugins/agent"
 
 [plugins.dev]
 repository = "dev-standards"
+path = "plugins/dev"
 
 # Every repository has Markdown, so documentation is never detected. Select it explicitly.
 [plugins.documentation]
 repository = "documentation-standards"
+path = "plugins/documentation"
 
 # Learning has no file to detect. Select it explicitly in a project that teaches.
 [plugins.learning]
 repository = "learning-standards"
+path = "plugins/learning"
 
 [plugins.personal]
 repository = "personal-standards"
+path = "plugins/personal"
 
 [plugins.python]
 repository = "python-standards"
+path = "plugins/python"
 match = ["pyproject.toml", "*.py", "*.pyi"]
 
 [plugins.rust]
 repository = "rust-standards"
+path = "plugins/rust"
 match = ["Cargo.toml", "*.rs"]
 
 # File names cannot identify these frameworks. Select them explicitly.
@@ -56,3 +63,4 @@ dependencies = ["rust"]
 
 [plugins.template]
 repository = "plugin-template"
+path = "plugins/template"
