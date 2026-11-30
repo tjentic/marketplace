@@ -36,11 +36,11 @@ match = ["*.csproj", "*.cs", "*.sln", "*.slnx"]
 repository = "github-standards"
 path = "plugins/github"
 
-# A workflow file selects it.
+# Selecting it from workflow files would require it in every repository that has one.
+# Select it explicitly.
 [plugins.github-actions]
 repository = "github-standards"
 path = "plugins/github-actions"
-match = [".github/workflows/*.yml", ".github/workflows/*.yaml"]
 
 # Every repository has Markdown, so documentation is never detected. Select it explicitly.
 [plugins.documentation]
