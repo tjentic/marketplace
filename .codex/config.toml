@@ -10,3 +10,6 @@ enabled = true
 
 [plugins."github-actions@tjentic"]
 enabled = true
+
+[plugins."personal@tjentic"]
+enabled = true
