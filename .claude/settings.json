@@ -10,7 +10,6 @@
   "enabledPlugins": {
     "documentation@tjentic": true,
     "python@tjentic": true,
-    "github-actions@tjentic": true,
-    "personal@tjentic": true
+    "github-actions@tjentic": true
   }
 }
