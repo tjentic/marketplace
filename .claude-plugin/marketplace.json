@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/agent-standards.git",
         "path": "plugins/agent",
-        "sha": "2f06ff61386cc005c0468e22e4a548615221cd73"
+        "sha": "42d7fba495804a6bd773f946171d144d5d14a3af"
       }
     },
     {
@@ -29,7 +29,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
-        "sha": "235767b0413f6849b128d266bbaa56a386ee5d45"
+        "sha": "08fd92615a04b67fbff86452fced2a29baa635ca"
       }
     },
     {
@@ -65,7 +65,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/documentation-standards.git",
         "path": "plugins/documentation",
-        "sha": "d76eb1b17f6e518d03eb113d8d6cdee4062929b8"
+        "sha": "9be78011085c20c562461abf14b3c12cd3787a8c"
       }
     },
     {
@@ -74,7 +74,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/learning-standards.git",
         "path": "plugins/learning",
-        "sha": "6660fd3901977cd2f6975689e15e0abbaa2bcf7f"
+        "sha": "29199af321709ad22e5a889c194c1ea5084199ef"
       }
     },
     {
@@ -191,7 +191,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/plugin-template.git",
         "path": "plugins/template",
-        "sha": "07815d615b5f0fa61c5bf354fac3e06bdeef9424"
+        "sha": "1794d52135dfebcdc91d685a6dc28bf4be21217c"
       }
     }
   ]
