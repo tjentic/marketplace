@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/agent-standards.git",
         "path": "plugins/agent",
-        "sha": "71f9b6e4060422a4d11030648236a8850d16b733"
+        "sha": "2f06ff61386cc005c0468e22e4a548615221cd73"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
-        "sha": "9c76f8fca5906e692d100b2f1fe8db033244ddb3"
+        "sha": "235767b0413f6849b128d266bbaa56a386ee5d45"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -94,7 +94,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/documentation-standards.git",
         "path": "plugins/documentation",
-        "sha": "95742659a625a4a57c74c5426d3838369ea813ee"
+        "sha": "d76eb1b17f6e518d03eb113d8d6cdee4062929b8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -108,7 +108,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/learning-standards.git",
         "path": "plugins/learning",
-        "sha": "3c627a92ca33334d367a204d245024400c139d1a"
+        "sha": "6660fd3901977cd2f6975689e15e0abbaa2bcf7f"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/personal-standards.git",
         "path": "plugins/personal",
-        "sha": "cf953b3761d0a2e3b06eb033e1d5b574ddcfb7ef"
+        "sha": "886131b38791b4140c46c826faa08d6ba0e89a87"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/work-standards.git",
         "path": "plugins/work",
-        "sha": "3ab05870c47f9375d48827dc6b98f0156bad0bea"
+        "sha": "42c749a2094ec91fc801bd0d725568e22f0669a9"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/python-standards.git",
         "path": "plugins/python",
-        "sha": "583c211b24356017b4750e9fc858f5113a5d4951"
+        "sha": "9459894420e7de24224275ee1e408eb3ae9e195d"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/rust",
-        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
+        "sha": "76719828f53e2b7de0a5bbaea8887aca05cf707c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/diesel",
-        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
+        "sha": "76719828f53e2b7de0a5bbaea8887aca05cf707c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -192,7 +192,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/seaorm",
-        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
+        "sha": "76719828f53e2b7de0a5bbaea8887aca05cf707c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -206,7 +206,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/sqlx",
-        "sha": "263f0415132214dea3b9444e835e6e10d102e045"
+        "sha": "76719828f53e2b7de0a5bbaea8887aca05cf707c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -262,7 +262,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/plugin-template.git",
         "path": "plugins/template",
-        "sha": "0f2f8341131a9944ee6016e840a67cf26848cdea"
+        "sha": "07815d615b5f0fa61c5bf354fac3e06bdeef9424"
       },
       "policy": {
         "installation": "AVAILABLE",
