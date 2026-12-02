@@ -22,7 +22,8 @@ repository = "cpp-standards"
 path = "plugins/cpp"
 match = ["CMakeLists.txt", "*.cpp", "*.cc", "*.cxx", "*.hpp", "*.hh", "*.hxx"]
 
-# dev depends on design, so a client that selects dev also gets the design rules.
+# dev depends on design. Claude Code installs design with dev; Codex installs no
+# dependencies, so a Codex project selects design itself.
 [plugins.dev]
 repository = "dev-standards"
 path = "plugins/dev"
