@@ -1,6 +1,6 @@
 {
   "name": "tjentic",
-  "description": "Every plugin the tjentic organization publishes: agent, C++, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template.",
+  "description": "Every plugin the tjentic organization publishes: agent, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template.",
   "owner": {
     "name": "TJentic"
   },
@@ -30,6 +30,18 @@
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
         "sha": "08fd92615a04b67fbff86452fced2a29baa635ca"
+      },
+      "dependencies": [
+        "design"
+      ]
+    },
+    {
+      "name": "design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/design-standards.git",
+        "path": "plugins/design",
+        "sha": "ee8777a0867a783e39b1523111ecbd53e4cb0107"
       }
     },
     {
