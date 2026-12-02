@@ -47,6 +47,20 @@
       "category": "Productivity"
     },
     {
+      "name": "design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/design-standards.git",
+        "path": "plugins/design",
+        "sha": "ee8777a0867a783e39b1523111ecbd53e4cb0107"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "dotnet",
       "source": {
         "source": "git-subdir",

@@ -11,7 +11,7 @@
 name = "tjentic"
 display-name = "TJentic"
 owner = "TJentic"
-description = "Every plugin the tjentic organization publishes: agent, C++, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
+description = "Every plugin the tjentic organization publishes: agent, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
 
 [plugins.agent]
 repository = "agent-standards"
@@ -22,9 +22,16 @@ repository = "cpp-standards"
 path = "plugins/cpp"
 match = ["CMakeLists.txt", "*.cpp", "*.cc", "*.cxx", "*.hpp", "*.hh", "*.hxx"]
 
+# dev depends on design, so a client that selects dev also gets the design rules.
 [plugins.dev]
 repository = "dev-standards"
 path = "plugins/dev"
+dependencies = ["design"]
+
+# Requirements and design before code. No file names identify it. Select it explicitly.
+[plugins.design]
+repository = "design-standards"
+path = "plugins/design"
 
 [plugins.dotnet]
 repository = "dotnet-standards"
