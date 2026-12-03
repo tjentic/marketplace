@@ -4,4 +4,4 @@ permissions:
   contents: read
 jobs:
   standards:
-    uses: tjentic/plugin-template/.github/workflows/repository-standards.yml@e611d6875262f0500fd5ed5299b05ab211b26329
+    uses: tjentic/plugin-template/.github/workflows/repository-standards.yml@bb358b293839073551fd0a4ac6f41dce9ae510a4
