@@ -23,7 +23,7 @@ flowchart TB
 | 1 | A maintainer adds or changes a plugin in [`plugins.toml`](plugins.toml): its repository, its folder, the plugins it needs and the files that select it. |
 | 2 | `marketplace generate` writes [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) for Claude Code and [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json) for Codex. A new repository is pinned to its current head. |
 | 3 | `marketplace check` fails when either manifest differs from what the list and the pins produce. |
-| 4 | When a publisher merges, Renovate moves that repository's commit in both manifests in one pull request on its next run, about every four hours. The pull request merges through GitHub's auto-merge as soon as the required checks pass ([`renovate.json`](renovate.json)). |
+| 4 | When a publisher merges, Renovate moves that repository's commit in both manifests in one pull request on its next run, about every four hours. Renovate merges the pull request itself once the checks pass, as the [`renovate-config`](https://github.com/tjentic/renovate-config) preset sets for the pin group. |
 | 5 | `marketplace verify` fetches each pinned commit and fails if it doesn't publish the plugin under the listed name. |
 | 6 | Claude Code and Codex read the manifest written for them. |
 | 7 | Each client installs a plugin from its publisher at the pinned commit. |
