@@ -12,19 +12,7 @@ The one plugin marketplace for every tjentic standards repository. Read the
 - The command is a Python package (`src/marketplace/`) that follows the selected
   python-standards conventions. Use Python 3.14 and uv.
 
-Run these checks before a pull request leaves draft. `marketplace verify` and
-`claude plugin validate .` need network access and the Claude Code CLI.
-
-```sh
-uv sync --locked
-uv run --locked ruff format --check
-uv run --locked ruff check
-uv run --locked mypy
-uv run --locked pytest
-uv run --locked marketplace check
-uv run --locked marketplace verify
-claude plugin validate .
-```
+CI runs the checks on each pull request's head. It doesn't run `claude plugin validate .`, which needs the Claude Code CLI: run that locally before a pull request leaves draft.
 
 ## Merging
 
