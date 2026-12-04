@@ -12,7 +12,7 @@ The one plugin marketplace for every tjentic standards repository. Read the
 - The command is a Python package (`src/marketplace/`) that follows the selected
   python-standards conventions. Use Python 3.14 and uv.
 
-CI runs the checks on each pull request's head. It doesn't run `claude plugin validate .`, which needs the Claude Code CLI: run that locally before a pull request leaves draft.
+[CI](.github/workflows/ci.yml) runs the checks on each pull request. It doesn't run `claude plugin validate .`, which needs the Claude Code CLI: run that locally before a pull request leaves draft.
 
 ## Merging
 
