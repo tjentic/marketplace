@@ -99,6 +99,29 @@ def test_problems_reports_a_plugin_missing_from_its_commit(
     ]
 
 
+def test_problems_starts_no_maintenance_between_fetches(
+    catalog: Catalog,
+    publish: Publish,
+    store: Path,
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Background maintenance rewrites `shallow` while a later fetch relies on it."""
+    pins = {
+        "rust-standards": publish("rust-standards", RUST),
+        "python-standards": publish("python-standards", PYTHON),
+    }
+    trace = tmp_path / "trace"
+    monkeypatch.setenv("GIT_TRACE2_EVENT", str(trace))
+
+    problems(catalog, pins, store)
+
+    events = [json.loads(line) for line in trace.read_text("utf-8").splitlines()]
+    commands = [event["argv"] for event in events if event["event"] == "start"]
+    assert any("fetch" in command for command in commands)
+    assert not [command for command in commands if "maintenance" in command]
+
+
 def test_problems_reports_a_commit_it_cannot_fetch(
     catalog: Catalog, publish: Publish, store: Path
 ) -> None:

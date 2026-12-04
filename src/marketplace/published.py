@@ -26,10 +26,13 @@ def problems(catalog: Catalog, pins: Mapping[str, str], store: Path) -> list[str
     """Fetch every pinned commit into `store` and describe each mismatch found."""
     _git(store, "init", "--quiet", "--bare")
     for repository in catalog.repositories:
+        # Maintenance outlives its fetch and rewrites the store's `shallow` file,
+        # which fails whichever later fetch is using it.
         _git(
             store,
             "fetch",
             "--quiet",
+            "--no-auto-maintenance",
             "--no-tags",
             "--depth=1",
             "--",
