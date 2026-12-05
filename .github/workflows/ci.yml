@@ -38,4 +38,4 @@ jobs:
         run: uv tool run --isolated --from git+https://github.com/tjentic/python-standards.git@c09302cb4ab262007a56927dc933037e3d01c3f7 check-python-standards --root .
       - name: Links and instruction files
         if: runner.os == 'Linux'
-        run: uv tool run --isolated --from "git+https://github.com/tjentic/documentation-standards.git@c28375e99226d38a609f430332718780d958c0bc#subdirectory=packages/check-docs" check-docs --root .
+        run: uv tool run --isolated --from "git+https://github.com/tjentic/documentation-standards.git@2638be9014b228e6d6979be36d3cdc416b815faf#subdirectory=packages/check-docs" check-docs --root .
