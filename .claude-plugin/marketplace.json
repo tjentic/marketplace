@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/rust",
-        "sha": "86a81bb36fff48396430258bb35c4a1902efaa84"
+        "sha": "a944b3247727a09ebff9aa5bb664f0c867d50e8b"
       }
     },
     {
@@ -131,7 +131,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/diesel",
-        "sha": "86a81bb36fff48396430258bb35c4a1902efaa84"
+        "sha": "a944b3247727a09ebff9aa5bb664f0c867d50e8b"
       },
       "dependencies": [
         "rust"
@@ -143,7 +143,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/seaorm",
-        "sha": "86a81bb36fff48396430258bb35c4a1902efaa84"
+        "sha": "a944b3247727a09ebff9aa5bb664f0c867d50e8b"
       },
       "dependencies": [
         "rust"
@@ -155,7 +155,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/sqlx",
-        "sha": "86a81bb36fff48396430258bb35c4a1902efaa84"
+        "sha": "a944b3247727a09ebff9aa5bb664f0c867d50e8b"
       },
       "dependencies": [
         "rust"
@@ -203,7 +203,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/plugin-template.git",
         "path": "plugins/template",
-        "sha": "ab004d38bacf446e7b7c0679ab34ce1a64f09056"
+        "sha": "de00a157f3d403ec54caa865a4490d749b464e1f"
       }
     }
   ]
