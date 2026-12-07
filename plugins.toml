@@ -11,11 +11,16 @@
 name = "tjentic"
 display-name = "TJentic"
 owner = "TJentic"
-description = "Every plugin the tjentic organization publishes: agent, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
+description = "Every plugin the tjentic organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
 
 [plugins.agent]
 repository = "agent-standards"
 path = "plugins/agent"
+
+[plugins.bash]
+repository = "bash-standards"
+path = "plugins/bash"
+match = ["*.sh", "*.bash"]
 
 [plugins.cpp]
 repository = "cpp-standards"
