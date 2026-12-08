@@ -19,6 +19,20 @@
       "category": "Productivity"
     },
     {
+      "name": "bash",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/bash-standards.git",
+        "path": "plugins/bash",
+        "sha": "3ecfb43ed1f4c3fb665c2dfd4f2a287750d4a1ad"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "cpp",
       "source": {
         "source": "git-subdir",

@@ -1,6 +1,6 @@
 {
   "name": "tjentic",
-  "description": "Every plugin the tjentic organization publishes: agent, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template.",
+  "description": "Every plugin the tjentic organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template.",
   "owner": {
     "name": "TJentic"
   },
@@ -12,6 +12,15 @@
         "url": "https://github.com/tjentic/agent-standards.git",
         "path": "plugins/agent",
         "sha": "be10da7a2480a0a16ded06aac5523794af56f2e1"
+      }
+    },
+    {
+      "name": "bash",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tjentic/bash-standards.git",
+        "path": "plugins/bash",
+        "sha": "3ecfb43ed1f4c3fb665c2dfd4f2a287750d4a1ad"
       }
     },
     {
