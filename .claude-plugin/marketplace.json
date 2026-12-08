@@ -20,7 +20,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/bash-standards.git",
         "path": "plugins/bash",
-        "sha": "ea8e28d23383d06a68899bf194d0056b4eae2064"
+        "sha": "3ecfb43ed1f4c3fb665c2dfd4f2a287750d4a1ad"
       }
     },
     {
