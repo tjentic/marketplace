@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/agent-standards.git",
         "path": "plugins/agent",
-        "sha": "1aae39f525605716d20846043d38e884162ab666"
+        "sha": "4893a647cbbbd7391f98a0c7072ae2f273266c2c"
       }
     },
     {
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
-        "sha": "ae6a5c7b4e7ac09f1926079b538cd3fa3594910b"
+        "sha": "ed31a692a89c288ec0a5d3a073c3b1aba49409e0"
       },
       "dependencies": [
         "design"
@@ -50,7 +50,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/design-standards.git",
         "path": "plugins/design",
-        "sha": "849250cfb6cb4c479e3229cdc8ed79526208fd43"
+        "sha": "882ff5f9a9b686cb1185dfc50bc064fabf1259c8"
       }
     },
     {
@@ -68,7 +68,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/github-standards.git",
         "path": "plugins/github",
-        "sha": "73d18e4b6b6e0fb7264267a48fe1ce7c65dfb610"
+        "sha": "653ae7664a4a32eafad6061ea08f4345e837b114"
       }
     },
     {
@@ -77,7 +77,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/github-standards.git",
         "path": "plugins/github-actions",
-        "sha": "73d18e4b6b6e0fb7264267a48fe1ce7c65dfb610"
+        "sha": "653ae7664a4a32eafad6061ea08f4345e837b114"
       }
     },
     {
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/documentation-standards.git",
         "path": "plugins/documentation",
-        "sha": "4b797c8ddc03f66592836d89c01aff1b61061c8f"
+        "sha": "2ce6a05431a2ad9d05da82d89261252e671425a4"
       }
     },
     {
@@ -95,7 +95,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/learning-standards.git",
         "path": "plugins/learning",
-        "sha": "cc106bdb428fc3749dd6d3322c4c684edd6a99be"
+        "sha": "ea91201db401e65620cec0aeffc1e185bb75c107"
       }
     },
     {
@@ -104,7 +104,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/personal-standards.git",
         "path": "plugins/personal",
-        "sha": "9a211fd52f5c6c1733c2d70fb73952fe1a1a7d62"
+        "sha": "306f95d7f448b5d2e3d993d41ab60170abbf39df"
       }
     },
     {
@@ -113,7 +113,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/work-standards.git",
         "path": "plugins/work",
-        "sha": "405288a1396fdac24cb270a4c1dc3bc3b6398fbe"
+        "sha": "68b3921a320a31a160232a920ca3319e9279522c"
       }
     },
     {
@@ -131,7 +131,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/rust",
-        "sha": "b3df4c8640aecfc4765b39d78dc9ca37c9972ab7"
+        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
       }
     },
     {
@@ -140,7 +140,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/diesel",
-        "sha": "b3df4c8640aecfc4765b39d78dc9ca37c9972ab7"
+        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
       },
       "dependencies": [
         "rust"
@@ -152,7 +152,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/seaorm",
-        "sha": "b3df4c8640aecfc4765b39d78dc9ca37c9972ab7"
+        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
       },
       "dependencies": [
         "rust"
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/sqlx",
-        "sha": "b3df4c8640aecfc4765b39d78dc9ca37c9972ab7"
+        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
       },
       "dependencies": [
         "rust"
@@ -212,7 +212,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/plugin-template.git",
         "path": "plugins/template",
-        "sha": "92a80a598b242cde4ffec706efa7834587e71098"
+        "sha": "c93af70659c4f4d65852863942482768e4949d39"
       }
     }
   ]
