@@ -35,7 +35,7 @@ jobs:
         run: uv run --locked marketplace verify
       - name: Python standards
         if: runner.os == 'Linux'
-        run: uv tool run --isolated --from git+https://github.com/tjentic/python-standards.git@5d87b5a93d5a1cc91bb6cfb072b8d060fe39d308 check-python-standards --root .
+        run: uv tool run --isolated --from git+https://github.com/tjentic/python-standards.git@fad4304f3cc75156c1297fdfe17c8826fcc891eb check-python-standards --root .
       - name: Links and instruction files
         if: runner.os == 'Linux'
-        run: uv tool run --isolated --from "git+https://github.com/tjentic/documentation-standards.git@2ce6a05431a2ad9d05da82d89261252e671425a4#subdirectory=packages/check-docs" check-docs --root .
+        run: uv tool run --isolated --from "git+https://github.com/tjentic/documentation-standards.git@47605f1ba43462dddc7d47031912ad7fd2b7fd6f#subdirectory=packages/check-docs" check-docs --root .
